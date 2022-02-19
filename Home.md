@@ -5,8 +5,8 @@ Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahm
 ***
 
 ## Installation
-* . git clone https://github.com/JacobTh98/EIT_Measurement.git
-* . pip install -r requirements.txt
+* git clone https://github.com/JacobTh98/EIT_Measurement.git
+* pip install -r requirements.txt
 
 ## Messdatenaufnahme
 1. Anschließen des SpectraEIT-Kits
