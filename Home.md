@@ -8,7 +8,7 @@ Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahm
 * git clone https://github.com/JacobTh98/EIT_Measurement.git
 * pip install -r requirements.txt
 
-## [Messdatenaufnahme](https://github.com/JacobTh98/EIT_Measurement/blob/master/main.ipynb)
+## [Messdatenaufnahme](https://github.com/JacobTh98/EIT_Measurement/blob/master/Measurement.ipynb)
 1. Anschließen des SpectraEIT-Kits
 2. Anschließen des Schunk Drehtellers
 3. Herausfinden des richtigen Ports
