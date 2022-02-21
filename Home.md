@@ -16,7 +16,7 @@ Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahm
 5. Messung starten
 
 ## [Messdatenvisualisierung](https://github.com/JacobTh98/EIT_Measurement/blob/master/Reconstruction.ipynb)
-Voraussetzung ist, dass die zu visualisierenden bzw. zu rekonstruierenden Daten mit dem vorgegebenen Skript erstellt worden sind. Grund dafür ist die Parameterextraktion aus dem `info.txt` des Datensatzes. Anderenfalls müssten Funktionen der Bibliothek angepasst werden.
+Voraussetzung ist, dass die zu visualisierenden bzw. zu rekonstruierenden Daten mit dem vorgegebenen Skript `Messdatenaufnahme` erstellt worden sind. Grund dafür ist die Parameterextraktion aus dem `info.txt` des Datensatzes. Anderenfalls müssten Funktionen der Bibliothek angepasst werden.
 1. Definieren des Pfades zum Datensatz bzw. dem entsprechenden Ordner
 2. Auswahl der gewünschten Rekonstruktion
 
