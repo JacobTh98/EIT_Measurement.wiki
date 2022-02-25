@@ -1,6 +1,6 @@
 # Messdatenaufnahme mit dem SpectraEIT-Kit
 
-Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahme und die Visualisierung der Datensätze zu vereinfachen. Dafür wurde die Bibliothek `loby.py` geschrieben. Die Rekonstruktion der aufgenommenen Daten können mit Hilfe zweier Algorithmen und dessen Implementierung in [OpenEIT](https://github.com/OpenEIT) und [pyEIT](https://github.com/liubenyuan/pyEIT) vorgenommen. Der Versuchsaufbau beinhaltet auch einen Drehteller von [Schunk](https://schunk.com/shop/de/de?gclid=CjwKCAiAx8KQBhAGEiwAD3EiP8NxQk1sLJsbEDVDF8NAgCG_fTC6IqKnvy5oEqD18ojnLwEXBb2lrBoC9GYQAvD_BwE). Ohne diesen müssen selbstständig Änderungen an der Bibliothek vorgenommen werden.
+Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahme und die Visualisierung der Datensätze zu vereinfachen. Dafür wurde die Bibliothek `loby.py` geschrieben. Die Rekonstruktion der aufgenommenen Daten kann mit Hilfe zweier Algorithmen und dessen Implementierung in [OpenEIT](https://github.com/OpenEIT) und [pyEIT](https://github.com/liubenyuan/pyEIT) vorgenommen werden. Der Versuchsaufbau beinhaltet auch einen Drehteller von [Schunk](https://schunk.com/shop/de/de?gclid=CjwKCAiAx8KQBhAGEiwAD3EiP8NxQk1sLJsbEDVDF8NAgCG_fTC6IqKnvy5oEqD18ojnLwEXBb2lrBoC9GYQAvD_BwE). Ohne diesen müssen selbstständig Änderungen an der Bibliothek vorgenommen werden.
 
 ***
 
