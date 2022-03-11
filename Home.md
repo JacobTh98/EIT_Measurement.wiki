@@ -13,7 +13,7 @@ Dieses Repository stellt verschiedene Funktionen bereit, um die Messdatenaufnahm
 2. Anschließen des Schunk Drehtellers
 3. Herausfinden des richtigen Ports
 4. Definieren der Messparameter
-5. Herunterladen und Ausdrucken des [Zylinderkoordinatensystem](https://github.com/JacobTh98/EIT_Measurement/tree/master/images)
+5. Herunterladen und Ausdrucken des [Zylinderkoordinatensystem](https://github.com/JacobTh98/EIT_Measurement/blob/master/images/koordinate_system.png)
 5. Messung starten
 
 ## [Messdatenvisualisierung](https://github.com/JacobTh98/EIT_Measurement/blob/master/Reconstruction.ipynb)
