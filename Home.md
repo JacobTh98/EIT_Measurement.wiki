@@ -23,7 +23,7 @@ Voraussetzung ist, dass die zu visualisierenden bzw. zu rekonstruierenden Daten 
 
 
 ### Quellen
-[OpenEIT](https://github.com/OpenEIT/OpenEIT)
+[OpenEIT](https://github.com/OpenEIT/OpenEIT),
 [pyEIT](https://github.com/liubenyuan/pyEIT)
 ***
 Kontakt: jacob.thoenes@uni-rostock.de>
